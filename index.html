@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sri Wijayasundararamaya | Dambadeniya</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Playfair+Display:ital,wght@1,600&family=Noto+Sans+Sinhala:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Top Navigation Bar -->
+  <header class="header">
+    <div class="header-container">
+      <a href="index.html" class="logo-area">
+        <div class="logo-emblem">☸</div>
+        <div class="logo-text">
+          <span class="temple-name">Sri Wijayasundararamaya</span>
+          <span class="temple-loc">Dambadeniya · Sri Lanka</span>
+        </div>
+      </a>
+
+      <nav class="nav-menu">
+        <div class="dropdown">
+          <button class="dropbtn">About ▾</button>
+          <div class="dropdown-content">
+            <a href="about.html">History</a>
+            <a href="about.html">Architecture</a>
+          </div>
+        </div>
+
+        <div class="dropdown">
+          <button class="dropbtn">Rituals ▾</button>
+          <div class="dropdown-content">
+            <a href="activities.html">Daily Thevava</a>
+            <a href="activities.html">Poya Programs</a>
+          </div>
+        </div>
+
+        <div class="dropdown">
+          <button class="dropbtn">Media ▾</button>
+          <div class="dropdown-content">
+            <a href="gallery.html">Photo Gallery</a>
+            <a href="gallery.html">Live Streaming</a>
+          </div>
+        </div>
+
+        <div class="dropdown">
+          <button class="dropbtn">Features ▾</button>
+          <div class="dropdown-content">
+            <a href="#">Virtual Tour</a>
+            <a href="#">Museum</a>
+          </div>
+        </div>
+
+        <div class="dropdown">
+          <button class="dropbtn">News | Events ▾</button>
+          <div class="dropdown-content">
+            <a href="events.html">Esala Perahera</a>
+            <a href="events.html">Special Notices</a>
+          </div>
+        </div>
+
+        <a href="#" class="nav-item">Online Store</a>
+        <a href="donations.html" class="nav-item">Donation</a>
+
+        <div class="dropdown">
+          <button class="dropbtn lang-btn">🇬🇧 English ▾</button>
+          <div class="dropdown-content">
+            <a href="#">🇬🇧 English</a>
+            <a href="#">🇱🇰 සිංහල</a>
+          </div>
+        </div>
+
+        <div class="nav-icons">
+          <span class="icon" title="Search">🔍</span>
+          <span class="icon user-icon" title="Profile">👤</span>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Split Section -->
+  <main class="hero-split-container">
+    <div class="hero-panel left-panel">
+      <img src="images/temple1.jpg" alt="Temple Path and Wall" onerror="this.src='https://images.unsplash.com/photo-1586861203927-8025219f8e5f?w=1000&auto=format&fit=crop&q=80'">
+    </div>
+
+    <div class="hero-panel right-panel">
+      <img src="images/temple2.jpg" alt="Temple Entrance and Devotees" onerror="this.src='https://images.unsplash.com/photo-1596178060810-7266050bfa49?w=1000&auto=format&fit=crop&q=80'">
+      
+      <div class="welcome-banner">
+        <h1>Welcome !</h1>
+        <p>This is the official website of Sri Wijayasundararamaya, Dambadeniya, Sri Lanka the historic temple of the Third Kingdom of Sri Lanka.</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- Temple History & Video Section -->
+  <section class="history-section" id="about">
+    <div class="history-container">
+      
+      <div class="history-text">
+        <h2>A Brief History of the Dambadeniya Kingdom &amp; Sri Wijayasundararamaya</h2>
+        
+        <p>
+          The ancient Kingdom of Dambadeniya, situated in the Kurunegala District, rose to prominence during the 13th century as the capital of Sri Lanka. Established by King Vijayabahu III and later elevated by King Parakramabahu II, the kingdom became a vibrant center of cultural resilience, Buddhist scholarship, and classical Sinhala literature.
+        </p>
+        
+        <p>
+          At the spiritual heart of the kingdom stands the historic <strong>Sri Wijayasundararamaya (Dambadeniya Raja Maha Viharaya)</strong>. During King Parakramabahu II's reign, the sacred Tooth Relic of the Buddha was enshrined here to ensure its protection and veneration as the symbol of royal sovereignty.
+        </p>
+        
+        <p>
+          Religious tradition and vernacular architecture survive together on this site, dating back nearly 800 years.
+          <button id="readMoreBtn" class="read-more-btn" onclick="toggleDetails()">READ MORE ▾</button>
+        </p>
+      </div>
+
+      <div class="history-video-wrapper">
+        <div class="video-container">
+          <iframe 
+            src="https://www.youtube.com/embed/EIKzsS32DUw" 
+            title="Kingdom of Dambadeniya & Sri Wijayasundararamaya | Sri Lanka" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Collapsible Full Details Area -->
+    <div id="expandedHistory" class="expanded-history-container">
+      <div class="history-details-grid">
+        
+        <div class="detail-card">
+          <h3>Historical Significance</h3>
+          <p>
+            The temple was founded by King Vijayabahu, establishing Dambadeniya as the centre of political and religious power after Polonnaruwa. The kingdom sheltered the Sacred Tooth Relic from South Indian invasions, conferring royal legitimacy upon the ruler near the fortified palace on Maliga Gala.
+          </p>
+        </div>
+
+        <div class="detail-card">
+          <h3>Ancient Monuments &amp; Murals</h3>
+          <p>
+            <strong>Ancient Temple of the Tooth:</strong> A rare surviving timber-framed medieval building showcasing 13th-century carpentry.<br><br>
+            <strong>Vatadage:</strong> A classic circular relic house on a raised stone platform.<br><br>
+            <strong>Frescoes:</strong> Historic murals providing valuable insight into Dambadeniya-era iconography.
+          </p>
+        </div>
+
+        <div class="detail-card">
+          <h3>Location &amp; How to Reach</h3>
+          <p>
+            Located in Dambadeniya town (North Western Province), roughly 500m from the Kurunegala–Negombo main road. It sits about 20 km west of Kurunegala and within an hour's drive from Negombo, forming a natural bridge on the cultural circuit of Yapahuwa and Panduwas Nuwara.
+          </p>
+        </div>
+
+        <div class="detail-card">
+          <h3>Visitor Guidelines &amp; Etiquette</h3>
+          <ul class="visitor-tips">
+            <li><strong>Active Temple:</strong> Modest attire is required (covered shoulders and knees). Remove footwear before entering shrines.</li>
+            <li><strong>Preservation:</strong> Do not touch the fragile wooden Tooth Relic shrine. Request permission before photographing frescoes.</li>
+            <li><strong>Best Time:</strong> Dry season runs May–September; early mornings and Poya full-moon days offer rich cultural experiences.</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Latest News / Special Notices Section -->
+  <section class="latest-news-section" id="news">
+    <div class="news-container">
+      <h2 class="news-main-title">Latest News</h2>
+      
+      <div class="news-grid">
+        <!-- News Card 1 -->
+        <article class="news-card">
+          <div class="news-image">
+            <img src="images/news1.jpg" alt="Kandy Esala Perahera First Kumbal Procession" onerror="this.src='https://images.unsplash.com/photo-1546271876-af6caec5fae5?w=600&auto=format&fit=crop&q=80'">
+          </div>
+          <div class="news-content">
+            <h3 class="news-title">Kandy Esala Perahera First Kumbal Procession 2026</h3>
+            <p class="news-meta">August 19, 2026 | 9:17 am</p>
+            <a href="events.html" class="news-readmore">Read More</a>
+          </div>
+        </article>
+
+        <!-- News Card 2 -->
+        <article class="news-card">
+          <div class="news-image">
+            <img src="images/news2.jpg" alt="Art Exhibition 2026" onerror="this.src='https://images.unsplash.com/photo-1579783900882-c0d3dad7b119?w=600&auto=format&fit=crop&q=80'">
+          </div>
+          <div class="news-content">
+            <h3 class="news-title sinhala-title">“ඇසළ පෙරහරයි සිතුවම් පෙළහරයි 2026” සිතුවම් ප්‍රදර්ශනය</h3>
+            <p class="news-meta">August 18, 2026 | 9:25 pm</p>
+            <a href="events.html" class="news-readmore">Read More</a>
+          </div>
+        </article>
+
+        <!-- News Card 3 -->
+        <article class="news-card">
+          <div class="news-image">
+            <img src="images/news3.jpg" alt="Costume Donation" onerror="this.src='https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?w=600&auto=format&fit=crop&q=80'">
+          </div>
+          <div class="news-content">
+            <h3 class="news-title sinhala-title">ඇසළ පෙරහර මහා මංගල්ලයේ හස්ති වස්ත්‍ර පරිත්‍යාග කිරීම</h3>
+            <p class="news-meta">August 14, 2026 | 10:08 am</p>
+            <a href="events.html" class="news-readmore">Read More</a>
+          </div>
+        </article>
+      </div>
+
+      <!-- Pagination -->
+      <div class="news-pagination">
+        <a href="#" class="page-link">&laquo; Previous</a>
+        <a href="#" class="page-link active">1</a>
+        <a href="#" class="page-link">2</a>
+        <a href="#" class="page-link">3</a>
+        <a href="#" class="page-link">4</a>
+        <a href="#" class="page-link">5</a>
+        <a href="#" class="page-link">6</a>
+        <a href="#" class="page-link">Next &raquo;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Temple Leadership / Custodians Section -->
+  <section class="custodians-section">
+    <div class="custodians-container">
+      
+      <!-- Leader 1: Malwatta Chapter -->
+      <div class="custodian-card">
+        <div class="portrait-frame dark-frame">
+          <img src="images/image.jfif" alt="Most Venerable Tibbatuwawe Sri Siddhartha Sumangala Mahanayake Thero" onerror="this.src='https://via.placeholder.com/260x340/3a1c1a/ffffff?text=Mahanayake+Thero'">
+        </div>
+        <div class="custodian-info">
+          <p class="title">Most Venerable</p>
+          <h3 class="name">Tibbatuwawe Sri Siddhartha Sumangala</h3>
+          <p class="role">Mahanayake Thero</p>
+          <p class="chapter">Malwatta Chapter</p>
+        </div>
+      </div>
+
+      <!-- Leader 2: Asgiriya Chapter -->
+      <div class="custodian-card">
+        <div class="portrait-frame dark-frame">
+          <img src="images/thero2.jpg" alt="Most Venerable Warakagoda Sri Gnanarathana Mahanayake Thero" onerror="this.src='https://via.placeholder.com/260x340/3a1c1a/ffffff?text=Mahanayake+Thero'">
+        </div>
+        <div class="custodian-info">
+          <p class="title">Most Venerable</p>
+          <h3 class="name">Warakagoda Sri Gnanarathana</h3>
+          <p class="role">Mahanayake Thero</p>
+          <p class="chapter">Asgiriya Chapter</p>
+        </div>
+      </div>
+
+      <!-- Leader 3: Diyawadana Nilame / Chief Custodian -->
+      <div class="custodian-card">
+        <div class="portrait-frame gold-frame">
+          <img src="images/dela.jpg" alt="Pradeep Nilanga Dela Chief Custodian" onerror="this.src='https://via.placeholder.com/260x340/c59b27/ffffff?text=Chief+Custodian'">
+        </div>
+        <div class="custodian-info">
+          <h3 class="name standalone-name">Pradeep Nilanga Dela</h3>
+          <p class="role">Chief Custodian</p>
+          <p class="chapter">Sri Wijayasundararamaya</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Sri Wijayasundararamaya. All Rights Reserved.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
