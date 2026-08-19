@@ -1,0 +1,632 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', 'Noto Sans Sinhala', sans-serif;
+  color: #333;
+  background-color: #f7f7f7;
+  overflow-x: hidden;
+  line-height: 1.6;
+}
+
+/* =========================================
+   HEADER & NAVIGATION BAR
+   ========================================= */
+.header {
+  background-color: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 2rem;
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+/* Logo Area */
+.logo-area {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: #222;
+}
+
+.logo-emblem {
+  font-size: 2rem;
+  color: #c59b27;
+  background: #111;
+  border-radius: 4px;
+  padding: 2px 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.temple-name {
+  font-family: 'Cinzel', serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  letter-spacing: 0.5px;
+}
+
+.temple-loc {
+  font-size: 0.75rem;
+  color: #666;
+  font-weight: 500;
+}
+
+/* Navigation Menu */
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+}
+
+.nav-item, .dropbtn {
+  background: none;
+  border: none;
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: #333;
+  text-decoration: none;
+  cursor: pointer;
+  padding: 8px 4px;
+  transition: color 0.2s ease;
+}
+
+.nav-item:hover, .dropdown:hover .dropbtn {
+  color: #c59b27;
+}
+
+/* Dropdowns */
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #ffffff;
+  min-width: 170px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+  border-radius: 4px;
+  overflow: hidden;
+  z-index: 100;
+}
+
+.dropdown-content a {
+  color: #444;
+  padding: 10px 14px;
+  text-decoration: none;
+  display: block;
+  font-size: 0.85rem;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.dropdown-content a:hover {
+  background-color: #faf5e8;
+  color: #c59b27;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* Nav Utility Icons */
+.nav-icons {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-left: 8px;
+}
+
+.nav-icons .icon {
+  font-size: 1rem;
+  cursor: pointer;
+  color: #d97706;
+}
+
+/* =========================================
+   SPLIT HERO SECTION
+   ========================================= */
+.hero-split-container {
+  display: flex;
+  width: 100%;
+  height: calc(100vh - 75px);
+  min-height: 520px;
+  position: relative;
+}
+
+.hero-panel {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-panel img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Floating Bottom-Right Welcome Banner */
+.welcome-banner {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: #000000;
+  color: #ffffff;
+  padding: 1.8rem 2rem;
+  text-align: center;
+  box-shadow: 0 -4px 15px rgba(0, 0, 0, 0.4);
+}
+
+.welcome-banner h1 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 0.4rem;
+  letter-spacing: 0.5px;
+}
+
+.welcome-banner p {
+  font-size: 0.95rem;
+  font-weight: 300;
+  opacity: 0.9;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* =========================================
+   TEMPLE HISTORY & VIDEO SECTION
+   ========================================= */
+.history-section {
+  background-color: #ffffff;
+  padding: 5rem 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.history-container {
+  max-width: 1300px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 3.5rem;
+}
+
+.history-text {
+  flex: 1.1;
+}
+
+.history-text h2 {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #111111;
+  margin-bottom: 1.5rem;
+  line-height: 1.4;
+}
+
+.history-text p {
+  font-size: 0.95rem;
+  color: #333333;
+  line-height: 1.75;
+  margin-bottom: 1.4rem;
+  text-align: justify;
+}
+
+.read-more-btn {
+  background: none;
+  border: none;
+  color: #c59b27;
+  font-weight: 700;
+  font-size: 0.95rem;
+  font-family: inherit;
+  cursor: pointer;
+  padding: 0;
+  margin-left: 6px;
+  text-decoration: underline;
+  display: inline-block;
+}
+
+.read-more-btn:hover {
+  color: #111111;
+}
+
+.history-video-wrapper {
+  flex: 0.9;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.video-container {
+  position: relative;
+  width: 100%;
+  padding-bottom: 56.25%;
+  height: 0;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  background: #000000;
+}
+
+.video-container iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+/* Collapsible Details Area */
+.expanded-history-container {
+  max-width: 1300px;
+  width: 100%;
+  margin-top: 3rem;
+  display: none;
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+.expanded-history-container.show {
+  display: block;
+}
+
+.history-details-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.detail-card {
+  background: #fdfbf7;
+  border: 1px solid #ede4d3;
+  border-left: 4px solid #c59b27;
+  padding: 1.5rem;
+  border-radius: 6px;
+}
+
+.detail-card h3 {
+  font-size: 1.05rem;
+  color: #1a1a1a;
+  margin-bottom: 0.8rem;
+}
+
+.detail-card p, .detail-card ul {
+  font-size: 0.88rem;
+  color: #444;
+  line-height: 1.65;
+}
+
+.visitor-tips {
+  padding-left: 1.2rem;
+  margin-top: 0.5rem;
+}
+
+.visitor-tips li {
+  margin-bottom: 0.4rem;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* =========================================
+   LATEST NEWS / SPECIAL NOTICES SECTION
+   ========================================= */
+.latest-news-section {
+  background-color: #ffffff;
+  padding: 4.5rem 2rem 5rem 2rem;
+  display: flex;
+  justify-content: center;
+  border-top: 1px solid #f0ede6;
+}
+
+.news-container {
+  max-width: 1300px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.news-main-title {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 2.8rem;
+  color: #e66e28; /* Warm orange title tone */
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 3rem;
+  letter-spacing: 0.5px;
+}
+
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  width: 100%;
+}
+
+.news-card {
+  background: #ffffff;
+  border: 1px solid #e78235; /* Orange card border */
+  border-radius: 6px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.news-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(230, 110, 40, 0.15);
+}
+
+.news-image {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+  background-color: #f0f0f0;
+}
+
+.news-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.news-content {
+  padding: 1.4rem 1.2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  flex-grow: 1;
+}
+
+.news-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #111111;
+  line-height: 1.4;
+  margin-bottom: 0.6rem;
+  min-height: 48px;
+}
+
+.sinhala-title {
+  font-family: 'Noto Sans Sinhala', sans-serif;
+  font-size: 1.02rem;
+}
+
+.news-meta {
+  font-size: 0.78rem;
+  color: #999999;
+  margin-bottom: 1.2rem;
+}
+
+.news-readmore {
+  margin-top: auto;
+  font-size: 0.85rem;
+  color: #d97706;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.news-readmore:hover {
+  color: #b45309;
+  text-decoration: underline;
+}
+
+/* Pagination */
+.news-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 2.5rem;
+}
+
+.page-link {
+  color: #d97706;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+  padding: 2px 4px;
+}
+
+.page-link.active {
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.page-link:hover {
+  color: #9a3412;
+}
+
+/* =========================================
+   TEMPLE LEADERSHIP / CUSTODIANS SECTION
+   ========================================= */
+.custodians-section {
+  background-color: #f6ebd0; /* Soft warm cream background */
+  padding: 5rem 2rem;
+  display: flex;
+  justify-content: center;
+}
+
+.custodians-container {
+  max-width: 1200px;
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 3rem;
+}
+
+.custodian-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  max-width: 320px;
+  flex: 1 1 260px;
+}
+
+/* Ornate Portrait Frames */
+.portrait-frame {
+  width: 220px;
+  height: 280px;
+  padding: 10px;
+  background-color: #fff;
+  border-radius: 4px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+  margin-bottom: 1.5rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.portrait-frame:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.32);
+}
+
+/* Dark Carved Wood Frame */
+.dark-frame {
+  border: 8px solid #2e140d;
+  outline: 3px solid #5a2c1f;
+  outline-offset: -5px;
+}
+
+/* Gold Traditional Frame */
+.gold-frame {
+  border: 8px solid #b8860b;
+  outline: 3px solid #ffd700;
+  outline-offset: -5px;
+}
+
+.portrait-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Custodian Text Details */
+.custodian-info .title {
+  font-size: 0.95rem;
+  color: #222;
+  font-weight: 500;
+  margin-bottom: 2px;
+}
+
+.custodian-info .name {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #111;
+  line-height: 1.35;
+  margin-bottom: 4px;
+}
+
+.custodian-info .standalone-name {
+  margin-top: 1.2rem;
+}
+
+.custodian-info .role {
+  font-size: 0.95rem;
+  color: #333;
+  font-weight: 500;
+  margin-bottom: 2px;
+}
+
+.custodian-info .chapter {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #111;
+}
+
+/* =========================================
+   FOOTER
+   ========================================= */
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  background: #111111;
+  color: #888888;
+  font-size: 0.85rem;
+  width: 100%;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN (TABLET & MOBILE)
+   ========================================= */
+@media (max-width: 992px) {
+  .hero-split-container {
+    flex-direction: column;
+    height: auto;
+  }
+  
+  .hero-panel {
+    height: 380px;
+  }
+  
+  .nav-menu {
+    gap: 0.6rem;
+  }
+  
+  .nav-item, .dropbtn {
+    font-size: 0.8rem;
+  }
+
+  .history-container {
+    flex-direction: column;
+    gap: 2.5rem;
+  }
+  
+  .history-section {
+    padding: 3rem 1.5rem;
+  }
+
+  .history-text p {
+    text-align: left;
+  }
+
+  .news-grid {
+    grid-template-columns: 1fr;
+    max-width: 480px;
+  }
+
+  .custodians-section {
+    padding: 3.5rem 1.5rem;
+  }
+}
